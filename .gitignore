@@ -1,0 +1,80 @@
+# Visual Studio / .NET Framework
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.mdb
+*.cache
+
+# NuGet and package artifacts
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Python virtual environments and caches
+**/.venv/
+**/venv/
+**/env/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python build artifacts
+**/build/
+**/dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Machine-learning, browser, and application caches
+SmartJobHunter.Brain/data/
+**/.cache/
+**/.playwright/
+
+# Local databases and generated exports
+SmartJobHunter/data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.xlsx
+*.xls
+*.log
+
+# Generated resumes and per-company workspaces
+workspaces/
+workspace/
+generated/
+output/
+resumes/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local reports and temporary files
+uni_report.txt.txt
+*.tmp
+*.temp
+*.bak
+*.swp
+
